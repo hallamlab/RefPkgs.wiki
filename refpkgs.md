@@ -13,8 +13,8 @@
 | [GH94](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH94/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 94' | 695 | 0.9.7 | 2021-01-08 | CAZymes/GH94/seed_refpkg/final_outputs |
 | [PL11](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/PL11/seed_refpkg/final_outputs) | '' | 320 | 0.9.7 | 2021-01-08 | CAZymes/PL11/seed_refpkg/final_outputs |
 | [PilA](https://github.com/hallamlab/RefPkgs/blob/master/Direct_Interspecies_Electron_Transfer/pillin/seed_refpkg/final_outputs) | 'Type IV pilin N-terminus, including PilA' | 70 | 0.9.0 | 2020-09-13 | Direct_Interspecies_Electron_Transfer/pillin/seed_refpkg/final_outputs |
-| [PHAdeg](https://github.com/hallamlab/RefPkgs/blob/master/Hydrocarbons/PHA_degradation/PHA_depolymerases/final_outputs) | '' | 10 | 0.9.5 | 2020-11-19 | Hydrocarbons/PHA_degradation/PHA_depolymerases/final_outputs |
-| [HydA](https://github.com/hallamlab/RefPkgs/blob/master/Hydrogen/HydA/seed_refpkg/final_outputs) | '' | 93 | 0.9.5 | 2020-11-19 | Hydrogen/HydA/seed_refpkg/final_outputs |
+| [PHAdeg](https://github.com/hallamlab/RefPkgs/blob/master/Hydrocarbons/PHA_degradation/seed_refpkg/final_outputs) | 'PET degradation enzymes' | 10 | 0.11.0 | 2021-04-21 | Hydrocarbons/PHA_degradation/seed_refpkg/final_outputs |
+| [HydA](https://github.com/hallamlab/RefPkgs/blob/master/Hydrogen/HydA/seed_refpkg/final_outputs) | '[FeFe] hydrogenase, group A, B1, B3' | 93 | 0.11.0 | 2021-04-21 | Hydrogen/HydA/seed_refpkg/final_outputs |
 | [HgcA](https://github.com/hallamlab/RefPkgs/blob/master/Mercury/HgcA/seed_refpkg/final_outputs) | '' | 108 | 0.11.0 | 2021-04-09 | Mercury/HgcA/seed_refpkg/final_outputs |
 | [HgcB](https://github.com/hallamlab/RefPkgs/blob/master/Mercury/HgcB/seed_refpkg/final_outputs) | '' | 122 | 0.11.0 | 2021-04-09 | Mercury/HgcB/seed_refpkg/final_outputs |
 | [McrA](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/McrA/MAG_update_RaxML-NG/final_outputs) | 'Methyl coenzyme M reductase alpha subunit' | 424 | 0.9.6 | 2020-06-23 | Methanogenesis/McrA/MAG_update_RaxML-NG/final_outputs |
@@ -32,7 +32,8 @@
 | [NifH](https://github.com/hallamlab/RefPkgs/blob/master/Nitrogen_metabolism/Fixation/NifH/seed_refpkg/final_outputs) | 'Nitrogenase iron protein [TIGR01287,EC:1.18.6.1]' | 660 | 0.9.6 | 2020-12-03 | Nitrogen_metabolism/Fixation/NifH/seed_refpkg/final_outputs |
 | [NxrB](https://github.com/hallamlab/RefPkgs/blob/master/Nitrogen_metabolism/Nitrification/NxrB/seed_refpkg/final_outputs) | 'nitrate reductase / nitrite oxidoreductase, beta subunit' | 648 | 0.8.9 | 2020-09-11 | Nitrogen_metabolism/Nitrification/NxrB/seed_refpkg/final_outputs |
 | [XmoA](https://github.com/hallamlab/RefPkgs/blob/master/Nitrogen_metabolism/Nitrification/XmoA/XmoA_seed/final_outputs) | 'Alpha subunits of copper membrane monooxygenase enzymes' | 37 | 0.10.1 | 2021-02-15 | Nitrogen_metabolism/Nitrification/XmoA/XmoA_seed/final_outputs |
-| [PuhA](https://github.com/hallamlab/RefPkgs/blob/master/Photosynthesis/PuhA/seed_refpkg/final_outputs) | '' | 47 | 0.9.5 | 2020-11-19 | Photosynthesis/PuhA/seed_refpkg/final_outputs |
+| [ProP](https://github.com/hallamlab/RefPkgs/blob/master/Osmoprotectants/ProP/seed_refpkg/final_outputs) | '' | 7 | 0.11.0 | 2021-04-20 | Osmoprotectants/ProP/seed_refpkg/final_outputs |
+| [PuhA](https://github.com/hallamlab/RefPkgs/blob/master/Photosynthesis/PuhA/seed_refpkg/final_outputs) | 'Photosynthetic reaction center H subunit' | 47 | 0.11.0 | 2021-04-21 | Photosynthesis/PuhA/seed_refpkg/final_outputs |
 | [cbbS](https://github.com/hallamlab/RefPkgs/blob/master/Photosynthesis/cbbS/seed_refpkg/final_outputs) | '' | 597 | 0.11.0 | 2021-04-16 | Photosynthesis/cbbS/seed_refpkg/final_outputs |
 | [CysD](https://github.com/hallamlab/RefPkgs/blob/master/Sulfur_metabolism/CysD/seed_refpkg/final_outputs) | 'sulfate adenylyltransferase (SAT), small subunit' | 93 | 0.9.5 | 2020-11-20 | Sulfur_metabolism/CysD/seed_refpkg/final_outputs |
 | [CysH](https://github.com/hallamlab/RefPkgs/blob/master/Sulfur_metabolism/CysH/seed_refpkg/final_outputs) | '' | 2289 | 0.11.0 | 2021-03-26 | Sulfur_metabolism/CysH/seed_refpkg/final_outputs |
