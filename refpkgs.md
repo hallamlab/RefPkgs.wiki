@@ -1,16 +1,16 @@
 | Name | Description | Leaf nodes | TreeSAPP | Created | Path |
 | -- | -- | -- | -- | -- | -- |
-| [Aldedh](https://github.com/hallamlab/RefPkgs/blob/master/Ambiguous/Aldedh/seed_refpkg/final_outputs) | '' | 3411 | 0.11.0 | 2021-04-19 | Ambiguous/Aldedh/seed_refpkg/final_outputs |
+| [Aldedh](https://github.com/hallamlab/RefPkgs/blob/master/Ambiguous/Aldedh/seed_refpkg/final_outputs) | 'Aldehyde dehydrogenase superfamily [COG1012]' | 3411 | 0.11.0 | 2021-04-19 | Ambiguous/Aldedh/seed_refpkg/final_outputs |
 | [AA10](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/AA10/seed_refpkg/final_outputs) | '' | 699 | 0.9.6 | 2020-12-13 | CAZymes/AA10/seed_refpkg/final_outputs |
-| [GH101](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH101/seed_refpkg/final_outputs) | '' | 113 | 0.9.7 | 2021-01-08 | CAZymes/GH101/seed_refpkg/final_outputs |
-| [GH102](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH102/seed_refpkg/final_outputs) | '' | 727 | 0.9.7 | 2021-01-08 | CAZymes/GH102/seed_refpkg/final_outputs |
-| [GH103](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH103/seed_refpkg/final_outputs) | '' | 1145 | 0.9.7 | 2021-01-08 | CAZymes/GH103/seed_refpkg/final_outputs |
-| [GH109](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH109/seed_refpkg/final_outputs) | '' | 376 | 0.8.4 | 2020-06-23 | CAZymes/GH109/seed_refpkg/final_outputs |
-| [GH115](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH115/seed_refpkg/final_outputs) | '' | 267 | 0.8.6 | 2020-06-29 | CAZymes/GH115/seed_refpkg/final_outputs |
-| [GH126](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH126/seed_refpkg/final_outputs) | '' | 112 | 0.9.2 | 2020-10-07 | CAZymes/GH126/seed_refpkg/final_outputs |
-| [GH163](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH163/seed_refpkg/final_outputs) | '' | 102 | 0.8.4 | 2020-06-23 | CAZymes/GH163/seed_refpkg/final_outputs |
-| [GH67](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH67/seed_refpkg/final_outputs) | '' | 372 | 0.8.6 | 2020-06-29 | CAZymes/GH67/seed_refpkg/final_outputs |
-| [GH94](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH94/seed_refpkg/final_outputs) | '' | 695 | 0.9.7 | 2021-01-08 | CAZymes/GH94/seed_refpkg/final_outputs |
+| [GH101](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH101/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 101' | 113 | 0.9.7 | 2021-01-08 | CAZymes/GH101/seed_refpkg/final_outputs |
+| [GH102](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH102/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 102' | 727 | 0.9.7 | 2021-01-08 | CAZymes/GH102/seed_refpkg/final_outputs |
+| [GH103](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH103/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 103' | 1145 | 0.9.7 | 2021-01-08 | CAZymes/GH103/seed_refpkg/final_outputs |
+| [GH109](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH109/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 109' | 376 | 0.8.4 | 2020-06-23 | CAZymes/GH109/seed_refpkg/final_outputs |
+| [GH115](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH115/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 115' | 267 | 0.8.6 | 2020-06-29 | CAZymes/GH115/seed_refpkg/final_outputs |
+| [GH126](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH126/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 126' | 112 | 0.9.2 | 2020-10-07 | CAZymes/GH126/seed_refpkg/final_outputs |
+| [GH163](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH163/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 163' | 102 | 0.8.4 | 2020-06-23 | CAZymes/GH163/seed_refpkg/final_outputs |
+| [GH67](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH67/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 67' | 372 | 0.8.6 | 2020-06-29 | CAZymes/GH67/seed_refpkg/final_outputs |
+| [GH94](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/GH94/seed_refpkg/final_outputs) | 'Glycoside hydrolase family 94' | 695 | 0.9.7 | 2021-01-08 | CAZymes/GH94/seed_refpkg/final_outputs |
 | [PL11](https://github.com/hallamlab/RefPkgs/blob/master/CAZymes/PL11/seed_refpkg/final_outputs) | '' | 320 | 0.9.7 | 2021-01-08 | CAZymes/PL11/seed_refpkg/final_outputs |
 | [PilA](https://github.com/hallamlab/RefPkgs/blob/master/Direct_Interspecies_Electron_Transfer/pillin/seed_refpkg/final_outputs) | 'Type IV pilin N-terminus, including PilA' | 70 | 0.9.0 | 2020-09-13 | Direct_Interspecies_Electron_Transfer/pillin/seed_refpkg/final_outputs |
 | [PHAdeg](https://github.com/hallamlab/RefPkgs/blob/master/Hydrocarbons/PHA_degradation/PHA_depolymerases/final_outputs) | '' | 10 | 0.9.5 | 2020-11-19 | Hydrocarbons/PHA_degradation/PHA_depolymerases/final_outputs |
@@ -20,6 +20,7 @@
 | [McrA](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/McrA/MAG_update_RaxML-NG/final_outputs) | 'Methyl coenzyme M reductase alpha subunit' | 424 | 0.9.6 | 2020-06-23 | Methanogenesis/McrA/MAG_update_RaxML-NG/final_outputs |
 | [McrA](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/McrA/seed_refpkg/final_outputs) | '' | 251 | 0.11.0 | 2021-04-19 | Methanogenesis/McrA/seed_refpkg/final_outputs |
 | [McrB](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/McrB/seed_refpkg/final_outputs) | '' | 122 | 0.11.0 | 2021-04-19 | Methanogenesis/McrB/seed_refpkg/final_outputs |
+| [McrG](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/McrG/seed_refpkg/final_outputs) | '' | 123 | 0.11.0 | 2021-04-19 | Methanogenesis/McrG/seed_refpkg/final_outputs |
 | [NapA](https://github.com/hallamlab/RefPkgs/blob/master/Nitrogen_metabolism/Denitrification/NapA/seed_refpkg/final_outputs) | 'Periplasmic nitrate reductase, large subunit' | 765 | 0.8.9 | 2020-09-14 | Nitrogen_metabolism/Denitrification/NapA/seed_refpkg/final_outputs |
 | [NirK](https://github.com/hallamlab/RefPkgs/blob/master/Nitrogen_metabolism/Denitrification/NirK/seed_refpkg/final_outputs) | 'nitrite reductase (NO-forming)' | 325 | 0.9.0 | 2020-09-14 | Nitrogen_metabolism/Denitrification/NirK/seed_refpkg/final_outputs |
 | [NirS](https://github.com/hallamlab/RefPkgs/blob/master/Nitrogen_metabolism/Denitrification/NirS/seed_refpkg/final_outputs) | 'nitrite reductase (NO-forming) / hydroxylamine reductase' | 511 | 0.8.9 | 2020-09-12 | Nitrogen_metabolism/Denitrification/NirS/seed_refpkg/final_outputs |
