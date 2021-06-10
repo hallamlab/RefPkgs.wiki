@@ -19,7 +19,7 @@
 | [HgcB](https://github.com/hallamlab/RefPkgs/blob/master/Mercury/HgcB/seed_refpkg/final_outputs) | 'Mercury methylation enzyme complex, beta subunit' | 122 | 0.11.0 | 2021-04-21 | Mercury/HgcB/seed_refpkg/final_outputs |
 | [DUF2102](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/DUF2102/seed_refpkg/final_outputs) | '' | 50 | 0.11.0 | 2021-04-21 | Methanogenesis/DUF2102/seed_refpkg/final_outputs |
 | [DUF2112](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/DUF2112/seed_refpkg/final_outputs) | '' | 89 | 0.11.0 | 2021-04-21 | Methanogenesis/DUF2112/seed_refpkg/final_outputs |
-| [McrA](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/McrA/seed_refpkg/final_outputs) | 'Methyl coenzyme M reductase alpha subunit' | 204 | 0.11.0 | 2021-04-23 | Methanogenesis/McrA/seed_refpkg/final_outputs |
+| [McrA](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/McrA/seed_refpkg/final_outputs) | 'Methyl coenzyme-M reductase subunit alpha' | 193 | 0.11.0 | 2021-04-30 | Methanogenesis/McrA/seed_refpkg/final_outputs |
 | [McrB](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/McrB/seed_refpkg/final_outputs) | 'Methyl-coenzyme M reductase beta subunit' | 122 | 0.11.0 | 2021-04-19 | Methanogenesis/McrB/seed_refpkg/final_outputs |
 | [McrG](https://github.com/hallamlab/RefPkgs/blob/master/Methanogenesis/McrG/seed_refpkg/final_outputs) | 'Methyl-coenzyme M reductase gamma subunit' | 123 | 0.11.0 | 2021-04-19 | Methanogenesis/McrG/seed_refpkg/final_outputs |
 | [HzsA](https://github.com/hallamlab/RefPkgs/blob/master/Nitrogen_metabolism/Annamox/Hzs/seed_refpkg/final_outputs) | 'Hydrazine synthase alpha subunit' | 19 | 0.11.0 | 2021-04-21 | Nitrogen_metabolism/Annamox/Hzs/seed_refpkg/final_outputs |
@@ -66,4 +66,6 @@
 | [PF01409b](https://github.com/hallamlab/RefPkgs/blob/master/Translation/PF01409/seed_refpkg_bac/final_outputs) | 'tRNA synthetases class II core domain (F)' | 891 | 0.8.9 | 2020-09-08 | Translation/PF01409/seed_refpkg_bac/final_outputs |
 | [PF01655](https://github.com/hallamlab/RefPkgs/blob/master/Translation/PF01655/seed_refpkg/final_outputs) | 'Ribosomal protein L32' | 220 | 0.8.9 | 2020-09-07 | Translation/PF01655/seed_refpkg/final_outputs |
 | [PF01866](https://github.com/hallamlab/RefPkgs/blob/master/Translation/PF01866/seed_refpkg/final_outputs) | 'Putative diphthamide synthesis protein' | 229 | 0.8.9 | 2020-09-07 | Translation/PF01866/seed_refpkg/final_outputs |
+| [RadA](https://github.com/hallamlab/RefPkgs/blob/master/Translation/RadA/seed_refpkg/final_outputs) | 'Archaeal RecA family recombinase' | 53 | 0.11.1 | 2021-06-02 | Translation/RadA/seed_refpkg/final_outputs |
+| [RecA](https://github.com/hallamlab/RefPkgs/blob/master/Translation/RecA/seed_refpkg/final_outputs) | 'RecA bacterial DNA recombination protein' | 1128 | 0.11.1 | 2021-05-05 | Translation/RecA/seed_refpkg/final_outputs |
 | [RpoB](https://github.com/hallamlab/RefPkgs/blob/master/Translation/RpoB/seed_refpkg/final_outputs) | 'RNA polymerase beta subunit' | 697 | 0.9.9 | 2021-01-21 | Translation/RpoB/seed_refpkg/final_outputs |
